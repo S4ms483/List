@@ -5,8 +5,12 @@
 
 #include "list.h"
 
-void VisualDump(List list)
+void VisualDump(List list, int nDump)
 {
+    char graph[50] = {0};
+
+    sprintf(graph, "graph%d.txt", nDump);
+
     FILE* graphFile = fopen(graph, "w");
     assert(graphFile != NULL);
 
@@ -63,4 +67,6 @@ void VisualDump(List list)
     }
 
     fprintf(graphFile, "}");
+
+    fclose(graphFile);
 }

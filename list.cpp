@@ -64,6 +64,30 @@ void ListDel(List* list, int delInd)
 }
 
 
+int GetHead(List list)
+{
+    return list.nodes[0].next;
+}
+
+
+int GetTail(List list)
+{
+    return list.nodes[0].prev;
+}
+
+
+int GetPrev(List list, int ind)
+{
+    return list.nodes[ind].prev;
+}
+
+
+int GetNext(List list, int ind)
+{
+    return list.nodes[ind].next;
+}
+
+
 void ListDestroy(List* list)
 {
     free(list->nodes);

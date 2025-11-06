@@ -1,7 +1,10 @@
+#ifndef GRAPH_H_
+#define GRAPH_H_
+
 #include <stdio.h>
 
 #include "list.h"
 
-static const char* graph = "graph.txt";
+void VisualDump(List list, int nDump);
 
-void VisualDump(List list);
+#endif //GRAPH_H_

@@ -3,6 +3,7 @@
 #include "list.h"
 #include "dump.h"
 #include "graph.h"
+#include "site.h"
 
 int main() 
 {
@@ -19,12 +20,14 @@ int main()
     ListAddAfter(&list, val2, 1);
 
     ListAddAfter(&list, val3, 2);
+    
+    SiteDump(list);
 
     ListDel(&list, 1);
 
     ListDump(list);
-    
-    VisualDump(list);
+
+    SiteDump(list);
 
     ListDestroy(&list);
 }

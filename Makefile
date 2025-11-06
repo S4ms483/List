@@ -11,7 +11,7 @@ FLAGS = -D _DEBUG -ggdb3 -std=c++17 -O0 -Wall -Wextra -Weffc++ -Waggressive-loop
 
 CXX = g++
 
-SRC = main.cpp list.cpp dump.cpp graph.cpp
+SRC = main.cpp list.cpp dump.cpp graph.cpp site.cpp
 
 OBJ = $(SRC:.cpp=.o)
 
